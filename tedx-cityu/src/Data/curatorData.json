@@ -1,0 +1,16 @@
+[
+    {
+        "img": "Curators/Jeslyne Kaori.jpeg",
+        "fname": "Jeslyne Kaori",
+        "lname": "Purnomo",
+        "major": "Year 2, Global Business Systems Management",
+        "position": "Curator"
+    },
+    {
+        "img": "Curators/Hudson Lois.jpeg",
+        "fname": "Hudson Lois",
+        "lname": "Marcus",
+        "major": "Year 2, Computer Science",
+        "position": "Curator"
+    }
+]
